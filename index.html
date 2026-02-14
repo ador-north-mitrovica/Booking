@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ador Hotel | 4-Star Premium Stay North Mitrovica</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #c5a059; /* Gold */
+            --primary-dark: #a3823d;
+            --dark: #1a1a1a;
+            --light: #f8f9fa;
+            --text: #333;
+            --white: #ffffff;
+            --overlay: rgba(0,0,0,0.6);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--light);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark);
+        }
+
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+
+        /* --- Buttons --- */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 2px solid var(--primary);
+            color: var(--dark);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: transparent;
+        }
+
+        .btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(197, 160, 89, 0.4);
+        }
+
+        .btn-fill {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-fill:hover {
+            background: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+
+        /* --- Floating WhatsApp --- */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px #999;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background-color: #128c7e;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* --- Header --- */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 26, 26, 0.95);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 999;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            color: var(--primary);
+            font-size: 24px;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: var(--white);
+            font-size: 14px;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--primary);
+        }
+
+        .lang-switch button {
+            background: none;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 5px 10px;
+            cursor: pointer;
+            font-size: 12px;
+            margin-left: 5px;
+        }
+
+        .lang-switch button.active {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(var(--overlay), var(--overlay)), url('https://i.ibb.co/PsGVsn1M/3-E904649-3-A0-D-40-EE-A622-29-B0-AAF5566-B.jpg') center/cover no-repeat fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 10px rgba(0,11,11,12.13);
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .stars { color: var(--primary); font-size: 20px; margin-bottom: 10px; }
+
+        /* --- Section Styling --- */
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title span {
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 14px;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+        }
+
+        /* --- Highlights/Badges --- */
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .highlight-card {
+            background: var(--white);
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-bottom: 3px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        .highlight-card:hover { transform: translateY(-10px); }
+
+        .score-badge {
+            background: var(--primary);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin: 0 auto 15px;
+            font-size: 1.2rem;
+        }
+
+        /* --- Rooms --- */
+        .room-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .room-card {
+            background: var(--white);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .room-card:hover {
+            transform: scale(1.02);
+        }
+
+        .room-img {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .room-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .room-card:hover .room-img img { transform: scale(1.1); }
+
+        .room-details { padding: 25px; }
+
+        .room-details h3 { font-size: 1.5rem; margin-bottom: 10px; }
+        
+        .room-amenities {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .room-amenities span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .room-amenities i { color: var(--primary); }
+
+        /* --- NEW SECTION: Detailed Facilities --- */
+        .facilities-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .fac-category-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border-left: 4px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        .fac-category-card:hover { transform: translateY(-5px); }
+
+        .fac-category-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--dark);
+        }
+
+        .fac-category-card h3 i { color: var(--primary); }
+
+        .fac-list li {
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+            color: #555;
+            display: flex;
+            align-items: start;
+            gap: 10px;
+        }
+
+        .fac-list li i { 
+            color: var(--primary); 
+            font-size: 0.8rem; 
+            margin-top: 5px;
+        }
+
+        /* --- Gallery --- */
+        .gallery-nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-item {
+            height: 200px;
+            overflow: hidden;
+            border-radius: 4px;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .gallery-item:hover img { transform: scale(1.1); opacity: 0.8; }
+
+        /* --- Reviews & Booking --- */
+        .booking-bar {
+            background: var(--dark);
+            padding: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        
+        .booking-logo-btn {
+            background: var(--white);
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+        }
+        
+        .booking-logo-btn:hover { transform: scale(1.05); background: var(--primary); color: white; }
+
+        /* --- Facilities List (Mini - in About) --- */
+        .facilities-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .facility-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 10px;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        .facility-item i { color: var(--primary); font-size: 1.2rem; }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 60px 10% 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 { color: var(--primary); margin-bottom: 20px; }
+        .footer-col p, .footer-col li { margin-bottom: 10px; color: #aaa; }
+        .footer-col i { color: var(--primary); margin-right: 10px; width: 20px; }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            header { padding: 10px 20px; flex-direction: column; gap: 10px; }
+            nav ul { gap: 10px; font-size: 12px; }
+        }
+    </style>
+</head>
+<body data-lang="en">
+
+    <a href="https://wa.me/381654831600" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header>
+        <div class="logo">ADOR HOTEL</div>
+        <nav>
+            <ul>
+                <li><a href="#home" data-key="nav_home">Home</a></li>
+                <li><a href="#about" data-key="nav_about">About</a></li>
+                <li><a href="#rooms" data-key="nav_rooms">Rooms</a></li>
+                <li><a href="#facilities-full" data-key="nav_facilities">Facilities</a></li>
+                <li><a href="#gallery" data-key="nav_gallery">Gallery</a></li>
+                <li><a href="#contact" data-key="nav_contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switch">
+            <button onclick="changeLang('en')" class="active">EN</button>
+            <button onclick="changeLang('de')">DE</button>
+            <button onclick="changeLang('fr')">FR</button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <h1 data-aos="fade-up" data-key="hero_title">Experience Luxury in North Mitrovica</h1>
+        <p data-aos="fade-up" data-aos-delay="200" data-key="hero_sub">Exceptional comfort, sparkling clean facilities, and top-tier service rated 9.1 by our guests.</p>
+        <div data-aos="fade-up" data-aos-delay="400">
+            <a href="#rooms" class="btn btn-fill" data-key="hero_btn">Book Your Stay</a>
+        </div>
+    </section>
+
+    <section id="highlights">
+        <div class="highlights-grid">
+            <div class="highlight-card" data-aos="fade-up">
+                <div class="score-badge">9.4</div>
+                <h4 data-key="high_comfort">Room Comfort</h4>
+                <p data-key="high_comfort_desc">Guests rated comfort & quality exceptionally high.</p>
+            </div>
+            <div class="highlight-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="score-badge">9.3</div>
+                <h4 data-key="high_clean">Sparkling Clean</h4>
+                <p data-key="high_clean_desc">Impeccable cleanliness standards throughout property.</p>
+            </div>
+            <div class="highlight-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="score-badge">9.0</div>
+                <h4 data-key="high_value">Top Value</h4>
+                <p data-key="high_value_desc">Excellent value for money rated by verified guests.</p>
+            </div>
+            <div class="highlight-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="score-badge"><i class="fas fa-plane"></i></div>
+                <h4 data-key="high_transfer">Airport Transfer</h4>
+                <p data-key="high_transfer_desc">Convenient transfer services available upon request.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="background: white;">
+        <div class="section-title">
+            <span data-key="about_sub">Welcome to Ador Hotel</span>
+            <h2 data-key="about_title">Our Story</h2>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+            <div style="flex: 1; min-width: 300px;" data-aos="fade-right">
+                <img src="https://i.ibb.co/6cVZtd5P/510977841.jpg" alt="Hotel Interior" style="width: 100%; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            </div>
+            <div style="flex: 1; min-width: 300px;" data-aos="fade-left">
+                <p style="margin-bottom: 20px; font-size: 1.1rem; color: #555;" data-key="about_text">
+                    Conveniently situated in the Obilic part of Obilic, this property puts you close to attractions and interesting dining options. This 4-star property is packed with in-house facilities to improve the quality and joy of your stay.
+                </p>
+                <ul class="facilities-list" style="margin-top: 20px;">
+                    <li class="facility-item"><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+                    <li class="facility-item"><i class="fas fa-parking"></i> Free Parking</li>
+                    <li class="facility-item"><i class="fas fa-clock"></i> 24h Front Desk</li>
+                    <li class="facility-item"><i class="fas fa-utensils"></i> Restaurant & Bar</li>
+                    <li class="facility-item"><i class="fas fa-hot-tub"></i> Hot Tub</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms">
+        <div class="section-title">
+            <span data-key="rooms_sub">Accommodation</span>
+            <h2 data-key="rooms_title">Our Premium Rooms</h2>
+        </div>
+
+        <div class="room-grid">
+            <div class="room-card" data-aos="fade-up">
+                <div class="room-img">
+                    <img src="https://i.ibb.co/0yHq1Nr9/613100602.jpg" alt="Double Room Balcony">
+                </div>
+                <div class="room-details">
+                    <h3 data-key="room1_title">Double Room with Balcony</h3>
+                    <div class="room-amenities">
+                        <span><i class="fas fa-ruler-combined"></i> 24 m²</span>
+                        <span><i class="fas fa-bed"></i> 1 Double Bed</span>
+                        <span><i class="fas fa-wind"></i> AC</span>
+                        <span><i class="fas fa-mountain"></i> Balcony</span>
+                    </div>
+                    <p style="font-size: 0.9rem; color: #777; margin-bottom: 15px;">Soundproofing, Minibar, Private Bathroom, Flat-screen TV.</p>
+                    <a href="#contact" class="btn" style="width: 100%; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="room-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="room-img">
+                    <img src="https://i.ibb.co/tPWhPDbX/613100596.jpg" alt="Double Room">
+                </div>
+                <div class="room-details">
+                    <h3 data-key="room2_title">Double Room</h3>
+                    <div class="room-amenities">
+                        <span><i class="fas fa-ruler-combined"></i> 24 m²</span>
+                        <span><i class="fas fa-bed"></i> 1 Double Bed</span>
+                        <span><i class="fas fa-wind"></i> AC</span>
+                        <span><i class="fas fa-tv"></i> Flat TV</span>
+                    </div>
+                    <p style="font-size: 0.9rem; color: #777; margin-bottom: 15px;">Safe, Soundproofing, Free Toiletries, Wardrobe.</p>
+                    <a href="#contact" class="btn" style="width: 100%; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="room-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="room-img">
+                    <img src="https://i.ibb.co/BVbJyKVB/438310867.jpg" alt="Suite">
+                </div>
+                <div class="room-details">
+                    <h3 data-key="room3_title">Suite</h3>
+                    <div class="room-amenities">
+                        <span><i class="fas fa-ruler-combined"></i> 30 m²</span>
+                        <span><i class="fas fa-bed"></i> Double + Sofa Bed</span>
+                        <span><i class="fas fa-bath"></i> Bathtub</span>
+                        <span><i class="fas fa-coffee"></i> Coffee Machine</span>
+                    </div>
+                    <p style="font-size: 0.9rem; color: #777; margin-bottom: 15px;">Spacious, Dining Area, Bathrobe, Premium View.</p>
+                    <a href="#contact" class="btn" style="width: 100%; text-align: center;">Book Now</a>
+                </div>
+            </div>
+
+             <div class="room-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="room-img">
+                    <img src="https://i.ibb.co/1fhntjbK/438310577.jpg" alt="Triple Room">
+                </div>
+                <div class="room-details">
+                    <h3 data-key="room4_title">Triple Room with Balcony</h3>
+                    <div class="room-amenities">
+                        <span><i class="fas fa-ruler-combined"></i> 30 m²</span>
+                        <span><i class="fas fa-bed"></i> 1 Single + 1 Double</span>
+                        <span><i class="fas fa-users"></i> Family</span>
+                        <span><i class="fas fa-wind"></i> AC</span>
+                    </div>
+                    <p style="font-size: 0.9rem; color: #777; margin-bottom: 15px;">Ideal for families, Soundproofing, Desk, Free WiFi.</p>
+                    <a href="#contact" class="btn" style="width: 100%; text-align: center;">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities-full" style="background: #f1f3f5;">
+        <div class="section-title">
+            <span>Everything you need</span>
+            <h2>Facilities & Amenities</h2>
+        </div>
+
+        <div class="facilities-wrapper">
+            
+            <div class="fac-category-card" data-aos="fade-up">
+                <h3><i class="fas fa-utensils"></i> Eating & Drinking</h3>
+                <ul class="fac-list">
+                    <li><i class="fas fa-check"></i> Restaurant</li>
+                    <li><i class="fas fa-check"></i> Bar & Café</li>
+                    <li><i class="fas fa-check"></i> Breakfast in the room</li>
+                    <li><i class="fas fa-check"></i> Room service</li>
+                    <li><i class="fas fa-check"></i> Alternative meal arrangements</li>
+                    <li><i class="fas fa-check"></i> Free bottled water</li>
+                    <li><i class="fas fa-check"></i> Fruit/snacks</li>
+                    <li><i class="fas fa-check"></i> Wine glasses</li>
+                </ul>
+            </div>
+
+            <div class="fac-category-card" data-aos="fade-up" data-aos-delay="100">
+                <h3><i class="fas fa-bed"></i> Room Comfort</h3>
+                <ul class="fac-list">
+                    <li><i class="fas fa-check"></i> Air conditioning (Individual)</li>
+                    <li><i class="fas fa-check"></i> Heating</li>
+                    <li><i class="fas fa-check"></i> Soundproofing</li>
+                    <li><i class="fas fa-check"></i> Balcony/terrace</li>
+                    <li><i class="fas fa-check"></i> Carpet</li>
+                    <li><i class="fas fa-check"></i> Closet & Table</li>
+                    <li><i class="fas fa-check"></i> Bedside outlet</li>
+                    <li><i class="fas fa-check"></i> Linens & Slippers</li>
+                </ul>
+            </div>
+
+            <div class="fac-category-card" data-aos="fade-up" data-aos-delay="200">
+                <h3><i class="fas fa-bath"></i> Hygiene & Bath</h3>
+                <ul class="fac-list">
+                    <li><i class="fas fa-check"></i> Private Shower</li>
+                    <li><i class="fas fa-check"></i> Hair dryer</li>
+                    <li><i class="fas fa-check"></i> Free Toiletries</li>
+                    <li><i class="fas fa-check"></i> Towels</li>
+                    <li><i class="fas fa-check"></i> Hand sanitizer</li>
+                    <li><i class="fas fa-check"></i> Trash can</li>
+                </ul>
+            </div>
+
+            <div class="fac-category-card" data-aos="fade-up">
+                <h3><i class="fas fa-concierge-bell"></i> Services</h3>
+                <ul class="fac-list">
+                    <li><i class="fas fa-check"></i> 24-hour Reception</li>
+                    <li><i class="fas fa-check"></i> 24-hour Security</li>
+                    <li><i class="fas fa-check"></i> Ironing service</li>
+                    <li><i class="fas fa-check"></i> Invoice provided</li>
+                    <li><i class="fas fa-check"></i> Elevator (Accessible)</li>
+                    <li><i class="fas fa-check"></i> Fire extinguishers</li>
+                    <li><i class="fas fa-check"></i> Safe/Security features</li>
+                </ul>
+            </div>
+
+            <div class="fac-category-card" data-aos="fade-up" data-aos-delay="100">
+                <h3><i class="fas fa-wifi"></i> Tech & Media</h3>
+                <ul class="fac-list">
+                    <li><i class="fas fa-check"></i> Free Wi-Fi in all rooms</li>
+                    <li><i class="fas fa-check"></i> Wi-Fi in public areas</li>
+                    <li><i class="fas fa-check"></i> Satellite/cable channels</li>
+                    <li><i class="fas fa-check"></i> Telephone</li>
+                </ul>
+            </div>
+
+            <div class="fac-category-card" data-aos="fade-up" data-aos-delay="200">
+                <h3><i class="fas fa-star"></i> Relax & General</h3>
+                <ul class="fac-list">
+                    <li><i class="fas fa-hot-tub"></i> Hot tub</li>
+                    <li><i class="fas fa-parking"></i> Free Car parking</li>
+                    <li><i class="fas fa-plane"></i> Airport transfer</li>
+                    <li><i class="fas fa-users"></i> Family rooms available</li>
+                    <li><i class="fas fa-ban"></i> Non-smoking rooms</li>
+                    <li><i class="fas fa-smoking"></i> Designated Smoking area</li>
+                    <li><i class="fas fa-language"></i> Lang: English, Chinese, Croatian</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="gallery" style="background: var(--white);">
+        <div class="section-title">
+            <span data-key="gallery_sub">Visual Tour</span>
+            <h2 data-key="gallery_title">Photo Gallery</h2>
+        </div>
+
+        <div class="gallery-nav">
+            <button class="btn btn-fill" onclick="filterGallery('all')">All</button>
+            <button class="btn" onclick="filterGallery('rooms')">Rooms</button>
+            <button class="btn" onclick="filterGallery('property')">Property</button>
+            <button class="btn" onclick="filterGallery('facilities')">Facilities</button>
+            <button class="btn" onclick="filterGallery('dining')">Dining</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            </div>
+    </section>
+
+    <section id="reviews">
+        <div class="section-title">
+            <span data-key="reviews_sub">Guest Feedback</span>
+            <h2 data-key="reviews_title">Exceptional 9.1/10</h2>
+        </div>
+        <div style="text-align: center; margin-bottom: 40px;">
+            <p>Based on 224 verified reviews</p>
+        </div>
+        
+        <div class="highlights-grid">
+            <div style="text-align:center;">
+                <div class="score-badge" style="background:var(--dark);">9.0</div>
+                <h5>Cleanliness</h5>
+            </div>
+            <div style="text-align:center;">
+                <div class="score-badge" style="background:var(--dark);">9.0</div>
+                <h5>Location</h5>
+            </div>
+            <div style="text-align:center;">
+                <div class="score-badge" style="background:var(--dark);">9.0</div>
+                <h5>Service</h5>
+            </div>
+            <div style="text-align:center;">
+                <div class="score-badge" style="background:var(--dark);">9.0</div>
+                <h5>Value</h5>
+            </div>
+        </div>
+
+        <div class="booking-bar">
+            <a href="https://www.booking.com/hotel/xk/ador-north-mitrovica.en-us.html" target="_blank" class="booking-logo-btn">
+                <i class="fas fa-h-square"></i> Booking.com
+            </a>
+            <a href="https://www.agoda.com/ador-hotel-north-mitrovica/hotel/all/obilic-xk.html" target="_blank" class="booking-logo-btn">
+                <i class="fas fa-plane"></i> Agoda
+            </a>
+            <a href="https://www.tripadvisor.com/HotelHighlight-g774868-d27501845-Reviews-Ador_Hotel_North_Mitrovica-Mitrovica.html" target="_blank" class="booking-logo-btn">
+                <i class="fas fa-tripadvisor"></i> TripAdvisor
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" style="background: var(--dark); color: white;">
+        <div class="section-title">
+            <span style="color:var(--primary);">Find Us</span>
+            <h2 style="color:white;">Location & Contact</h2>
+        </div>
+
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Ador Hotel</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Obilic, North Mitrovica</p>
+                <p><i class="fas fa-phone"></i> +381 65 48 31 600</p>
+                <p><i class="fas fa-train"></i> Train Station: 1.1 km</p>
+                <p><i class="fas fa-plane"></i> Pristina Airport: 38.0 km</p>
+            </div>
+            <div class="footer-col">
+                <h4>Good to Know</h4>
+                <p><strong>Check-in:</strong> From 14:00 to 23:30</p>
+                <p><strong>Check-out:</strong> From 10:00 to 11:00</p>
+                <p><strong>Children:</strong> All children are welcome.</p>
+                <p><strong>Payment:</strong> Cash & Card accepted</p>
+            </div>
+            <div class="footer-col">
+                <h4>Facilities</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i> Free Wi-Fi in all rooms</li>
+                    <li><i class="fas fa-check"></i> Daily Housekeeping</li>
+                    <li><i class="fas fa-check"></i> Security [24-hour]</li>
+                    <li><i class="fas fa-check"></i> Soundproof rooms</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="width: 100%; height: 300px; border-radius: 8px; overflow: hidden; margin-top: 20px;">
+            <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?q=Ador%20Hotel%20North%20Mitrovica&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+
+        <div class="copyright">
+            © 2026 Ador Hotel North Mitrovica. All rights reserved.
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Init Animation
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Gallery Data
+        const images = [
+            // Rooms
+            { src: "https://i.ibb.co/ymkwJ8qt/438310123.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/S7f3yKf1/438311079.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/HDMVwNMW/438310642.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/1fhntjbK/438310577.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/BVbJyKVB/438310867.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/pvrRdDMx/613100627.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/tPWhPDbX/613100596.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/0yHq1Nr9/613100602.jpg", cat: "rooms" },
+            { src: "https://i.ibb.co/1YKd38rM/438311056.jpg", cat: "rooms" },
+            // Property
+            { src: "https://i.ibb.co/R4NrmyDf/611815400.jpg", cat: "property" },
+            { src: "https://i.ibb.co/fVrZgdDR/612168648.jpg", cat: "property" },
+            { src: "https://i.ibb.co/XxwLtw7d/611815622.jpg", cat: "property" },
+            { src: "https://i.ibb.co/NdLCVQhC/611815742.jpg", cat: "property" },
+            { src: "https://i.ibb.co/6cVZtd5P/510977841.jpg", cat: "property" },
+            { src: "https://i.ibb.co/mVPNZqTj/438309987.jpg", cat: "property" },
+            { src: "https://i.ibb.co/ksFG69GB/611815528.jpg", cat: "property" },
+            { src: "https://i.ibb.co/63YBT0c/438309837.jpg", cat: "property" },
+            // Facilities
+            { src: "https://i.ibb.co/4g2HF5SX/438311115.jpg", cat: "facilities" },
+            { src: "https://i.ibb.co/cK8qGh6Z/438311785.jpg", cat: "facilities" },
+            { src: "https://i.ibb.co/chH17TPK/438311172.jpg", cat: "facilities" },
+            { src: "https://i.ibb.co/6RGqDPTN/438311369.jpg", cat: "facilities" },
+            { src: "https://i.ibb.co/fYJMtqtm/438311181.jpg", cat: "facilities" },
+            { src: "https://i.ibb.co/HpXBrKTL/535079858.jpg", cat: "facilities" },
+            { src: "https://i.ibb.co/k2j27kZL/535079764.jpg", cat: "facilities" },
+            // Dining
+            { src: "https://i.ibb.co/TDvBf1ht/438309327.jpg", cat: "dining" },
+            { src: "https://i.ibb.co/QvSK3bGJ/438309540.jpg", cat: "dining" },
+            // Other
+            { src: "https://i.ibb.co/wFnQFBjc/438309842.jpg", cat: "other" }
+        ];
+
+        // Load Gallery
+        const galleryGrid = document.getElementById('galleryGrid');
+        
+        function loadGallery(filter) {
+            galleryGrid.innerHTML = '';
+            images.forEach(img => {
+                if (filter === 'all' || img.cat === filter) {
+                    const div = document.createElement('div');
+                    div.className = 'gallery-item';
+                    div.setAttribute('data-aos', 'fade-in');
+                    div.innerHTML = `<img src="${img.src}" loading="lazy" alt="Ador Hotel Image">`;
+                    galleryGrid.appendChild(div);
+                }
+            });
+        }
+
+        function filterGallery(cat) {
+            loadGallery(cat);
+        }
+
+        // Initial Load
+        loadGallery('all');
+
+        // Language Data
+        const langData = {
+            en: {
+                nav_home: "Home", nav_about: "About", nav_rooms: "Rooms", nav_gallery: "Gallery", nav_contact: "Contact", nav_facilities: "Facilities",
+                hero_title: "Experience Luxury in North Mitrovica",
+                hero_sub: "Exceptional comfort, sparkling clean facilities, and top-tier service rated 9.1 by our guests.",
+                hero_btn: "Book Your Stay",
+                high_comfort: "Room Comfort", high_comfort_desc: "Guests rated comfort & quality exceptionally high.",
+                high_clean: "Sparkling Clean", high_clean_desc: "Impeccable cleanliness standards throughout property.",
+                high_value: "Top Value", high_value_desc: "Excellent value for money rated by verified guests.",
+                high_transfer: "Airport Transfer", high_transfer_desc: "Convenient transfer services available upon request.",
+                about_title: "Our Story", about_sub: "Welcome to Ador Hotel",
+                about_text: "Conveniently situated in the Obilic part of Obilic, this property puts you close to attractions and interesting dining options. This 4-star property is packed with in-house facilities to improve the quality and joy of your stay.",
+                rooms_title: "Our Premium Rooms", rooms_sub: "Accommodation",
+                room1_title: "Double Room with Balcony", room2_title: "Double Room", room3_title: "Suite", room4_title: "Triple Room",
+                gallery_title: "Photo Gallery", gallery_sub: "Visual Tour",
+                reviews_title: "Exceptional 9.1/10", reviews_sub: "Guest Feedback"
+            },
+            de: {
+                nav_home: "Startseite", nav_about: "Über Uns", nav_rooms: "Zimmer", nav_gallery: "Galerie", nav_contact: "Kontakt", nav_facilities: "Anlagen",
+                hero_title: "Erleben Sie Luxus in Nord-Mitrovica",
+                hero_sub: "Außergewöhnlicher Komfort, strahlend saubere Einrichtungen und erstklassiger Service, bewertet mit 9,1 von unseren Gästen.",
+                hero_btn: "Jetzt Buchen",
+                high_comfort: "Zimmerkomfort", high_comfort_desc: "Gäste bewerteten Komfort & Qualität außergewöhnlich hoch.",
+                high_clean: "Strahlend Sauber", high_clean_desc: "Tadellose Sauberkeitsstandards im gesamten Anwesen.",
+                high_value: "Top Preis-Leistung", high_value_desc: "Hervorragendes Preis-Leistungs-Verhältnis.",
+                high_transfer: "Flughafentransfer", high_transfer_desc: "Bequemer Transferservice auf Anfrage.",
+                about_title: "Unsere Geschichte", about_sub: "Willkommen im Ador Hotel",
+                about_text: "Günstig gelegen im Stadtteil Obilic, bringt Sie diese Unterkunft in die Nähe von Sehenswürdigkeiten und interessanten Restaurants. Dieses 4-Sterne-Anwesen bietet zahlreiche Einrichtungen für einen perfekten Aufenthalt.",
+                rooms_title: "Unsere Premium Zimmer", rooms_sub: "Unterkunft",
+                room1_title: "Doppelzimmer mit Balkon", room2_title: "Doppelzimmer", room3_title: "Suite", room4_title: "Dreibettzimmer",
+                gallery_title: "Fotogalerie", gallery_sub: "Visuelle Tour",
+                reviews_title: "Außergewöhnlich 9.1/10", reviews_sub: "Gästebewertungen"
+            },
+            fr: {
+                nav_home: "Accueil", nav_about: "À Propos", nav_rooms: "Chambres", nav_gallery: "Galerie", nav_contact: "Contact", nav_facilities: "Équipements",
+                hero_title: "Vivez le Luxe à Mitrovica Nord",
+                hero_sub: "Confort exceptionnel, installations étincelantes et service de premier ordre noté 9.1 par nos clients.",
+                hero_btn: "Réserver",
+                high_comfort: "Confort des Chambres", high_comfort_desc: "Les clients ont noté le confort et la qualité exceptionnellement haut.",
+                high_clean: "Propreté Étincelante", high_clean_desc: "Standards de propreté impeccables dans toute la propriété.",
+                high_value: "Meilleure Valeur", high_value_desc: "Excellent rapport qualité-prix selon les avis vérifiés.",
+                high_transfer: "Transfert Aéroport", high_transfer_desc: "Services de transfert pratiques disponibles sur demande.",
+                about_title: "Notre Histoire", about_sub: "Bienvenue à l'Hôtel Ador",
+                about_text: "Idéalement situé dans le quartier d'Obilic, cet établissement vous place à proximité des attractions et des options de restauration intéressantes. Cet établissement 4 étoiles regorge d'installations internes pour améliorer la qualité de votre séjour.",
+                rooms_title: "Nos Chambres Premium", rooms_sub: "Hébergement",
+                room1_title: "Chambre Double avec Balcon", room2_title: "Chambre Double", room3_title: "Suite", room4_title: "Chambre Triple",
+                gallery_title: "Galerie Photos", gallery_sub: "Visite Visuelle",
+                reviews_title: "Exceptionnel 9.1/10", reviews_sub: "Avis des Clients"
+            }
+        };
+
+        function changeLang(lang) {
+            // Update Text
+            const data = langData[lang];
+            for (const key in data) {
+                const element = document.querySelector(`[data-key="${key}"]`);
+                if (element) {
+                    element.textContent = data[key];
+                }
+            }
+            
+            // Update Buttons
+            document.querySelectorAll('.lang-switch button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
